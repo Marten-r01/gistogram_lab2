@@ -1,0 +1,105 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Исходные файлы">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Файлы заголовков">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Файлы ресурсов">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Файлы заголовков\Sequence">
+      <UniqueIdentifier>{23fd4763-0a79-4325-b8ac-6a54a243d10c}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Документы\Загрузки\errors.cpp">
+      <Filter>Файлы заголовков\Sequence</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Документы\Загрузки\tests.cpp">
+      <Filter>Файлы заголовков\Sequence</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Bin.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="BinaryTree.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="CSVExporter.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="HashTable.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="IHistogramBuilder.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="Person.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="Statistics.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="Timer.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="VectorBuilder.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="TreeBuilder.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="HashBuilder.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Документы\Загрузки\ArraySequence.h">
+      <Filter>Файлы заголовков\Sequence</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Документы\Загрузки\DynamicArray.h">
+      <Filter>Файлы заголовков\Sequence</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Документы\Загрузки\errors.h">
+      <Filter>Файлы заголовков\Sequence</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Документы\Загрузки\how_to_train_your_exception.h">
+      <Filter>Файлы заголовков\Sequence</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Документы\Загрузки\ImmutableArraySequence.h">
+      <Filter>Файлы заголовков\Sequence</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Документы\Загрузки\ImmutableListSequence.h">
+      <Filter>Файлы заголовков\Sequence</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Документы\Загрузки\LinkedList.h">
+      <Filter>Файлы заголовков\Sequence</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Документы\Загрузки\ListSequence.h">
+      <Filter>Файлы заголовков\Sequence</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Документы\Загрузки\Sequence.h">
+      <Filter>Файлы заголовков\Sequence</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Документы\Загрузки\sequence_ops.h">
+      <Filter>Файлы заголовков\Sequence</Filter>
+    </ClInclude>
+    <ClInclude Include="DataGenerate.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="BenchmarkResult.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
